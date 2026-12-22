@@ -12,3 +12,13 @@ São pessoas reais (atores de banco de imagem). Não apresentar como alunos, dep
 | 5 | 32847 | mulher fazendo joinha |
 | 6 | 8771 | chamada de vídeo em família |
 | 7 | 49461, 12820, 51530 | formanda com a mãe, formanda, brinde |
+
+
+## CORREÇÃO DE LICENÇA (22/12/2026)
+
+A anotação de que todas as fotos são de uso comercial livre estava errada. O Mixkit tem dois tipos de licença, e os vídeos abaixo dão sinal da "Restricted License" (só uso pessoal): o arquivo 1080p deles não é liberado.
+
+- NÃO impulsionar nem publicar: 49459, 8978, 16179, 32847, 8771, 49461, 12820 (slides 1, 2, 3, 5, 6 e 7)
+- Com sinal de licença livre: 4761, 51121 e 51530
+
+Confirme na página de cada vídeo no Mixkit.

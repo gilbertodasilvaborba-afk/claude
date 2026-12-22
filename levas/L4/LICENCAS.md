@@ -15,3 +15,13 @@ Arquivos originais em `fontes/`. Pessoas reais (atores de banco de imagem): não
 | mixkit-32150.mp4 | 32150 | mulher estudando no sofá |
 | mixkit-15923.mp4 | 15923 | formanda pensando no futuro |
 | mixkit-13982.mp4 | 13982 | mãos no notebook |
+
+
+## CORREÇÃO DE LICENÇA (22/12/2026)
+
+A anotação de que todas as fotos são de uso comercial livre estava errada. O Mixkit tem dois tipos de licença, e os vídeos abaixo dão sinal da "Restricted License" (só uso pessoal): o arquivo 1080p deles não é liberado.
+
+- NÃO impulsionar nem publicar: 49459, 8978, 12820, 32847, 49461, 32150, 15923, 13982
+- Com sinal de licença livre: 4761 e 51530
+
+Confirme na página de cada vídeo no Mixkit.
